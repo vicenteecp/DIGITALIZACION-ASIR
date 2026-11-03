@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        input[type="radio"] {
+            appearance: none;
+        }
+
+        input[type="radio"]:checked + label {
+            background-color: #0b7ab0;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+
+        <h4><label>Habitaciones</label></h4>
+        <input type="radio" name="habitaciones" value="1" id="h1"><label for="h1">1</label>
+        <input type="radio" name="habitaciones" value="2" id="h2"><label for="h2">2</label>
+        <input type="radio" name="habitaciones" value="3" id="h3"><label for="h3">3</label>
+        <input type="radio" name="habitaciones" value="4" id="h4"><label for="h4">4</label>
+        <input type="radio" name="habitaciones" value="5" checked id="h5"><label for="h5">5</label>
+        <h4><label>Servicio</label></h4>
+        <input type="radio" name="servicio" value="1" id="s1"><label for="s1">1</label>
+        <input type="radio" name="servicio" value="2" id="s2"><label for="s2">2</label>
+        <input type="radio" name="servicio" value="3" id="s3"><label for="s3">3</label>
+        <input type="radio" name="servicio" value="4" id="s4"><label for="s4">4</label>
+        <input type="radio" name="servicio" value="5" checked id="s5"><label for="s5">5</label>
+        <h4><label>Ubicación</label></h4>
+        <input type="radio" name="ubicacion" value="1" id="u1"><label for="u1">1</label>
+        <input type="radio" name="ubicacion" value="2" id="u2"><label for="u2">2</label>
+        <input type="radio" name="ubicacion" value="3" id="u3"><label for="u3">3</label>
+        <input type="radio" name="ubicacion" value="4" id="u4"><label for="u4">4</label>
+        <input type="radio" name="ubicacion" value="5" checked id="u5"><label for="u5">5</label>
+        <br>
+        <br>
+        <textarea placeholder="El servicio increible..." name="valoracion" rows="20" cols="200"></textarea>
+        <br>
+        <label for="fotos">Subir fotos </label>
+        <input type="file"  hidden name="fotos" id="fotos">
+        <h4><label>¿De qué tipo de viaje se trataba?</label></h4>
+        <input type="radio" name="viaje" value="negocio" id="v1"><label for="v1">Negocio</label>
+        <input type="radio" checked name="viaje" value="vacaciones" id="v2"><label for="v2">Vacaciones</label>
+        <br>
+        <h4><label>¿qué es lo más romántico de tu estancia?</label></h4>
+        <input type="checkbox" name="romantico" value="ambiente" id="r1"><label for="r1">Ambiente</label>
+        <input type="checkbox" name="romantico" value="personal" id="r2"><label for="r2">Servicio del personal</label>
+        <input type="checkbox" name="romantico" value="paquetes" id="r3"><label for="r3">Paquetes especiales</label>
+        <br>
+        <input type="submit" value="Enviar reseña">
+    </form>
+</body>
+</html>
