@@ -1,27 +1,22 @@
-/* ========== BASE DE LA PÁGINA ========== */
-
 body {
     font-family: Arial, sans-serif;
-    background-color: #eef2f5;   /* gris azulado muy suave de fondo */
-    color: #2d3a45;              /* texto gris oscuro, fácil de leer */
+    background-color: #eef2f5;
+    color: #2d3a45;
     margin: 0;
     padding: 40px 15px;
 }
 
-/* Caja blanca central que contiene todo */
 .contenedor {
     background-color: white;
-    max-width: 720px;            /* ancho máximo; en móvil se estrecha solo */
-    margin: 0 auto;              /* centrado, como el hr del ejercicio 3 */
+    max-width: 720px;
+    margin: 0 auto;
     padding: 40px;
     border-top: 8px solid #1f5f7a;
 }
 
-/* ========== TÍTULOS ========== */
-
 h1 {
     font-family: Georgia, serif;
-    color: #1f5f7a;              /* azul petróleo */
+    color: #1f5f7a;
     font-size: 36px;
     text-align: center;
     margin-top: 0;
@@ -29,15 +24,14 @@ h1 {
 }
 
 .subtitulo {
-    color: #5c6b77;
-    font-size: 18px;
+    color: #181c20;
+    font-size: 20px;
     font-style: italic;
     text-align: center;
     margin-top: 0;
     margin-bottom: 25px;
 }
 
-/* Línea corta amarilla bajo el título (amarillo de la bandera de Ecuador) */
 hr {
     border: none;
     height: 4px;
@@ -56,18 +50,13 @@ h2 {
     border-bottom: 2px solid #dde4ea;
 }
 
-/* ========== PÁRRAFOS ========== */
-
 p {
     font-size: 16px;
     line-height: 1.6;
-    text-align: justify;
+    text-align: center;
     margin-bottom: 20px;
 }
 
-/* ========== TRAYECTORIA ========== */
-
-/* Cada etapa es una caja con una barra de color a la izquierda */
 .etapa {
     background-color: #f4f8fa;
     border-left: 5px solid #1f5f7a;
@@ -75,7 +64,6 @@ p {
     margin-bottom: 15px;
 }
 
-/* El título de cada etapa (display: block para que funcione el margen) */
 .etapa-titulo {
     display: block;
     font-weight: bold;
@@ -83,12 +71,9 @@ p {
     margin-bottom: 5px;
 }
 
-/* La etapa actual cambia la barra a amarillo */
 .etapa-actual {
     border-left-color: #f2b705;
 }
-
-/* ========== ENLACES ========== */
 
 .lista-enlaces {
     line-height: 2;
@@ -104,8 +89,6 @@ p {
     color: #c79400;
     text-decoration: underline;
 }
-
-/* ========== PIE ========== */
 
 .footer {
     text-align: center;

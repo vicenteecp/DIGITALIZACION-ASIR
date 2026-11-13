@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio completo | Vicente Esparza</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        li {
+            list-style-type: none;
+            margin: 5px;
+        }
+
+        main div * {
+            width: fit-content;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            width: 10%;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: auto;
+        }
+
+        header {
+            background-color: #1f5f7a;
+            padding-top: 20px;
+        }
+
+        /* header y main: uno al lado del otro flotando a la izquierda
+           y ocupando el 90% de la altura (vh = altura de la ventana) */
+        header, main {
+            float: left;
+            height: 90vh;
+        }
+
+        /* main: ocupa el 90% de la pantalla.
+           overflow-y: auto le da su propia barra de scroll para que
+           el contenido largo no se salga de la caja */
+        main {
+            width: 90%;
+            overflow-y: auto;
+        }
+
+        /* secciones dentro del main: ancho 100%, alto automático
+           y espacio interior 10px */
+        main div {
+            width: 100%;
+            height: auto;
+            padding: 10px;
+        }
+
+        /* footer: debajo de header y main, sin flotar, todo el ancho */
+        footer {
+            clear: both;
+            width: 100%;
+        }
+
+       p {
+            width: fit-content;
+        }
+
+       body {
+            font-family: Verdana, Arial, sans-serif;
+            color: #2d3a45;
+            background-color: #eef2f5;
+            line-height: 1.6;
+        }
+
+       /* display: block hace que todo el rectángulo del enlace
+           sea clicable, no solo las letras */
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 8px;
+        }
+
+        nav a:hover {
+            background-color: #f2b705;
+            color: #1f5f7a;
+        }
+
+        /* Separación entre las tres secciones */
+        main div {
+            padding-bottom: 30px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            color: #1f5f7a;
+            font-size: 34px;
+        }
+
+        .subtitulo {
+            font-style: italic;
+            color: #5c6b77;
+            margin-bottom: 20px;
+        }
+
+        /* Como "main div *" les da fit-content, la línea amarilla
+           mide lo mismo que el texto del título */
+        h2 {
+            font-family: Georgia, serif;
+            color: #1f5f7a;
+            font-size: 24px;
+            border-bottom: 3px solid #f2b705;
+            padding-bottom: 5px;
+            margin: 20px 0 15px 0;
+        }
+
+        /* Selector de id: solo los párrafos de "Sobre mí" */
+        #sobremi p {
+            margin-bottom: 12px;
+        }
+
+        strong {
+            color: #1f5f7a;
+        }
+
+        /* Tarjetas de Experiencia y Proyectos.
+           Una clase (0,1,0) gana a "main div *" (0,0,2), por eso
+           aquí sí funciona width: 100% */
+        .tarjeta {
+            width: 100%;
+            background-color: white;
+            border-left: 5px solid #1f5f7a;
+            padding: 15px 20px;
+            margin: 0 0 15px 0;
+        }
+
+        .tarjeta:hover {
+            border-left-color: #f2b705;
+        }
+
+        .tarjeta h3 {
+            color: #1f5f7a;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .fecha {
+            color: #5c6b77;
+            font-size: 14px;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .tarjeta p {
+            margin-bottom: 8px;
+        }
+
+        /* Sublista de tecnologías como etiquetas en fila.
+           inline-block: se colocan una al lado de otra
+           pero aceptan padding y margen como una caja */
+        .tecnologias li {
+            display: inline-block;
+            background-color: #e3edf2;
+            color: #1f5f7a;
+            font-size: 13px;
+            padding: 3px 10px;
+            margin: 3px 5px 0 0;
+        }
+
+        footer {
+            background-color: #1f5f7a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        footer a {
+            color: #f2b705;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* El párrafo tiene fit-content: margin auto lo centra,
+           igual que el hr del ejercicio 3 */
+        footer p {
+            margin: 10px auto 0 auto;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobremi">Sobre mí</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="sobremi">
+            <h1>Vicente Esparza</h1>
+            <p class="subtitulo">Ingeniero en Sistemas | Estudiante de ASIR en CPES SEIM</p>
+
+            <h2>Sobre mí</h2>
+            <p>
+                Kaixo, soy Vicente. Vengo de <strong>Babahoyo</strong>, una ciudad de Ecuador,
+                y soy <strong>Ingeniero en Sistemas</strong> por la Universidad Técnica de Babahoyo.
+                Ahora estudio el ciclo de <strong>Administración de Sistemas Informáticos en Red (ASIR)</strong>
+                en CPES SEIM, en Donostia.
+            </p>
+            <p>
+                Llevo <strong>más de diez años</strong> trabajando en la educación pública con la tecnología
+                como herramienta principal: he mantenido laboratorios informáticos, instalado equipos y redes,
+                dado soporte técnico y enseñado a muchas personas a usar el ordenador por primera vez.
+            </p>
+            <p>
+                Con ASIR quiero <strong>ampliar mis conocimientos</strong>, mejorar mis habilidades y dedicarme
+                profesionalmente a la <strong>administración de sistemas y redes</strong>, para conseguir mejores
+                oportunidades laborales y sacar adelante a mi familia.
+            </p>
+            <p>
+                Fuera de clase, lo que más disfruto es <strong>pasar tiempo con mi familia y amigos</strong>.
+            </p>
+        </div>
+
+        <div id="experiencia">
+            <h2>Experiencia</h2>
+            <ul>
+                <li class="tarjeta">
+                    <h3>Docente de Informática <span class="fecha">| Colegios fiscales, Ecuador | 2018 – 2024</span></h3>
+                    <p>
+                        Impartí materias de informática y otras asignaturas en unidades educativas fiscales,
+                        diseñando recursos didácticos digitales para las clases.
+                    </p>
+                    <p>
+                        Gestioné calificaciones e información académica en plataformas tecnológicas y elaboré
+                        matrices de datos e informes para hacer seguimiento del progreso de los estudiantes.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>Plataformas de gestión académica</li>
+                        <li>Microsoft Teams</li>
+                        <li>Ofimática</li>
+                        <li>Recursos digitales</li>
+                    </ul>
+                </li>
+
+                <li class="tarjeta">
+                    <h3>Analista de Regulación <span class="fecha">| Dirección Distrital de Educación, Ecuador | 2016 – 2017</span></h3>
+                    <p>
+                        Instalé equipos informáticos y aplicaciones, monté redes de datos y di soporte y
+                        mantenimiento a los sistemas informáticos de la dirección distrital.
+                    </p>
+                    <p>
+                        Gestioné trámites a través de plataformas web institucionales y elaboré reportes
+                        y estadísticas de la gestión educativa.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>Instalación de hardware y software</li>
+                        <li>Redes de datos</li>
+                        <li>Soporte técnico</li>
+                        <li>Plataformas web</li>
+                    </ul>
+                </li>
+
+                <li class="tarjeta">
+                    <h3>Responsable de Aulas Tecnológicas Comunitarias <span class="fecha">| Ecuador | 2011 – 2016</span></h3>
+                    <p>
+                        Mantuve y actualicé los sistemas operativos de los laboratorios informáticos
+                        y elaboré planes de trabajo e informes mensuales de gestión.
+                    </p>
+                    <p>
+                        Formé a la comunidad en el uso del ordenador e internet, en un proyecto que ayudó
+                        a reducir el analfabetismo digital.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>GNU/Linux Ubuntu</li>
+                        <li>Mantenimiento de laboratorios</li>
+                        <li>Formación de usuarios</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        
+        <div id="proyectos">
+            <h2>Proyectos</h2>
+            <ul>
+                <li class="tarjeta">
+                    <h3>Currículum web publicado</h3>
+                    <p>
+                        Página con mi currículum creada desde cero en WebStorm, con una hoja de estilos
+                        externa y cajas para organizar la información. puedes revisarla en <a href=""></a>
+                    </p>
+                    <p>
+                        La gestioné con control de versiones y la publiqué en internet con GitHub Pages.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>HTML</li>
+                        <li>CSS externo</li>
+                        <li>Git</li>
+                        <li>GitHub Pages</li>
+                    </ul>
+                </li>
+
+                <li class="tarjeta">
+                    <h3>Página de receta con CSS</h3>
+                    <p>
+                        Página de una receta de tortilla de patatas maquetada a partir de una tabla
+                        de propiedades CSS que había que aplicar a cada elemento.
+                    </p>
+                    <p>
+                        Practiqué los selectores de etiqueta y de clase, la cascada, el modelo de caja
+                        y el efecto al pasar el ratón sobre los enlaces.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Selectores de clase</li>
+                        <li>:hover</li>
+                    </ul>
+                </li>
+
+                <li class="tarjeta">
+                    <h3>Tabla de cotizaciones de divisas</h3>
+                    <p>
+                        Tabla con el cambio entre euro, dólar, libra y yen, organizada en cabecera
+                        y cuerpo, con encabezados de fila y de columna.
+                    </p>
+                    <p>
+                        Le di estilo con filas alternas de color para facilitar la lectura y bordes
+                        fusionados en una sola línea.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>Tablas HTML</li>
+                        <li>nth-child</li>
+                        <li>border-collapse</li>
+                    </ul>
+                </li>
+
+                <li class="tarjeta">
+                    <h3>Simulación de redes</h3>
+                    <p>
+                        Diseño y simulación de redes en Cisco Packet Tracer durante el ciclo de ASIR.
+                    </p>
+                    <p>
+                        Configuración de dispositivos de red tanto de forma física como remota.
+                    </p>
+                    <ul class="tecnologias">
+                        <li>Cisco Packet Tracer</li>
+                        <li>Redes</li>
+                        <li>Configuración de dispositivos</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    </main>
+
+    <!-- ===================== PASO 6: FOOTER ===================== -->
+    <footer>
+        <ul>
+            <li><a href="https://github.com/vicenteecp" target="_blank">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+        </ul>
+        <p>Vicente Esparza | ASIR | 2026</p>
+    </footer>
+
+</body>
+</html>

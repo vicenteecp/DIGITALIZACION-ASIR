@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        .producto_card{
+            width: 300px;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .precio-oferta{
+            font-stretch: normal;
+            color: #e80630;
+            font-weight: bold;
+        }
+        .titulo-producto{
+            font-weight: bold;
+            font-family: "Franklin Gothic Book";
+            font-style: italic;
+        }
+        .titulo-producto:hover{
+            text-decoration: underline;
+        }
+        .btn-comprar{
+            color: #fff;
+            background-color: #007bff;
+            border: 1px transparent;
+            font-size: 1rem;
+            line-height: 1.5px;
+            padding: .375rem .75rem;
+            border-radius: .25rem;
+            transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+        }
+        .btn-comprar:hover{
+           color: #0069d9;
+            border: #0062cc 1px solid;
+        }
+    </style>
+</head>
+<body>
+<div class="producto-card">
+
+    <h3 class="titulo-producto">Auriculares Bluetooth</h3>
+
+    <img src="auriculares.jpg"
+         alt="Auriculares Bluetooth">
+
+    <p class="precio-anterior">$50.00</p>
+
+    <p class="precio-oferta">$35.00</p>
+
+    <button class="btn-comprar">
+        Comprar ahora
+    </button>
+
+</div>
+</body>
+</html>
