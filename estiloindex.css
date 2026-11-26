@@ -1,0 +1,65 @@
+/* Configuración general de la página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #222;
+    background-image: url("img/zorro.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Coloca los contenedores uno al lado del otro */
+.contenedores {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+    margin: 25px 0;
+}
+
+/* Diseño de cada cuadro */
+.cuadro {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #c9c9ff;
+    box-shadow: 0 4px 10px rgba(60, 60, 255, 0.35);
+    border-radius: 5px;
+    background-color: #fff;
+    text-align: center;
+}
+
+/* Títulos dentro de los cuadros */
+.cuadro h2 {
+    font-size: 20px;
+    margin-top: 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Espaciado de las listas */
+.cuadro li {
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+/* Apariencia de los enlaces */
+.cuadro a {
+    color: #2457a7;
+    text-decoration: none;
+}
+
+.cuadro a:hover {
+    text-decoration: underline;
+}
+h1{
+    font-family: "Bookman Old Style", Times, serif;
+    text-align: center;
+}
+/* En pantallas pequeñas, coloca los cuadros verticalmente */
+@media (max-width: 600px) {
+    .contenedores {
+        flex-direction: column;
+    }
+}
