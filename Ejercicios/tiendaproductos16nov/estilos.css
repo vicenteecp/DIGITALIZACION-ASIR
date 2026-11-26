@@ -1,0 +1,14 @@
+*{
+    margin: min(5px, auto);
+    padding: min(5px, auto);
+    height: min(5px, auto);
+    width: min(5px, auto);
+}
+body{
+    padding: max(20px, auto);
+    }
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}

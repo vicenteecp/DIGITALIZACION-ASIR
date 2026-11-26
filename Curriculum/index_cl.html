@@ -6,6 +6,7 @@
 
     <style>
 
+        /* estilos indicados en la tarea */
         * {
             margin: 0;
             padding: 0;
@@ -39,30 +40,22 @@
             padding-top: 20px;
         }
 
-        /* header y main: uno al lado del otro flotando a la izquierda
-           y ocupando el 90% de la altura (vh = altura de la ventana) */
         header, main {
             float: left;
             height: 90vh;
         }
 
-        /* main: ocupa el 90% de la pantalla.
-           overflow-y: auto le da su propia barra de scroll para que
-           el contenido largo no se salga de la caja */
         main {
             width: 90%;
             overflow-y: auto;
         }
 
-        /* secciones dentro del main: ancho 100%, alto automático
-           y espacio interior 10px */
         main div {
             width: 100%;
             height: auto;
             padding: 10px;
         }
 
-        /* footer: debajo de header y main, sin flotar, todo el ancho */
         footer {
             clear: both;
             width: 100%;
@@ -71,7 +64,7 @@
        p {
             width: fit-content;
         }
-
+/* estilos indicados en la tarea */
        body {
             font-family: Verdana, Arial, sans-serif;
             color: #2d3a45;
@@ -79,8 +72,6 @@
             line-height: 1.6;
         }
 
-       /* display: block hace que todo el rectángulo del enlace
-           sea clicable, no solo las letras */
         nav a {
             display: block;
             color: white;
@@ -95,7 +86,6 @@
             color: #1f5f7a;
         }
 
-        /* Separación entre las tres secciones */
         main div {
             padding-bottom: 30px;
         }
@@ -112,8 +102,6 @@
             margin-bottom: 20px;
         }
 
-        /* Como "main div *" les da fit-content, la línea amarilla
-           mide lo mismo que el texto del título */
         h2 {
             font-family: Georgia, serif;
             color: #1f5f7a;
@@ -123,7 +111,6 @@
             margin: 20px 0 15px 0;
         }
 
-        /* Selector de id: solo los párrafos de "Sobre mí" */
         #sobremi p {
             margin-bottom: 12px;
         }
@@ -132,9 +119,6 @@
             color: #1f5f7a;
         }
 
-        /* Tarjetas de Experiencia y Proyectos.
-           Una clase (0,1,0) gana a "main div *" (0,0,2), por eso
-           aquí sí funciona width: 100% */
         .tarjeta {
             width: 100%;
             background-color: white;
@@ -164,9 +148,6 @@
             margin-bottom: 8px;
         }
 
-        /* Sublista de tecnologías como etiquetas en fila.
-           inline-block: se colocan una al lado de otra
-           pero aceptan padding y margen como una caja */
         .tecnologias li {
             display: inline-block;
             background-color: #e3edf2;
@@ -198,8 +179,6 @@
             text-decoration: underline;
         }
 
-        /* El párrafo tiene fit-content: margin auto lo centra,
-           igual que el hr del ejercicio 3 */
         footer p {
             margin: 10px auto 0 auto;
             font-size: 13px;
@@ -311,7 +290,7 @@
                     <h3>Currículum web publicado</h3>
                     <p>
                         Página con mi currículum creada desde cero en WebStorm, con una hoja de estilos
-                        externa y cajas para organizar la información. puedes revisarla en <a href=""></a>
+                        externa y cajas para organizar la información.
                     </p>
                     <p>
                         La gestioné con control de versiones y la publiqué en internet con GitHub Pages.
@@ -341,44 +320,11 @@
                         <li>:hover</li>
                     </ul>
                 </li>
-
-                <li class="tarjeta">
-                    <h3>Tabla de cotizaciones de divisas</h3>
-                    <p>
-                        Tabla con el cambio entre euro, dólar, libra y yen, organizada en cabecera
-                        y cuerpo, con encabezados de fila y de columna.
-                    </p>
-                    <p>
-                        Le di estilo con filas alternas de color para facilitar la lectura y bordes
-                        fusionados en una sola línea.
-                    </p>
-                    <ul class="tecnologias">
-                        <li>Tablas HTML</li>
-                        <li>nth-child</li>
-                        <li>border-collapse</li>
-                    </ul>
-                </li>
-
-                <li class="tarjeta">
-                    <h3>Simulación de redes</h3>
-                    <p>
-                        Diseño y simulación de redes en Cisco Packet Tracer durante el ciclo de ASIR.
-                    </p>
-                    <p>
-                        Configuración de dispositivos de red tanto de forma física como remota.
-                    </p>
-                    <ul class="tecnologias">
-                        <li>Cisco Packet Tracer</li>
-                        <li>Redes</li>
-                        <li>Configuración de dispositivos</li>
-                    </ul>
-                </li>
             </ul>
         </div>
 
     </main>
 
-    <!-- ===================== PASO 6: FOOTER ===================== -->
     <footer>
         <ul>
             <li><a href="https://github.com/vicenteecp" target="_blank">GitHub</a></li>

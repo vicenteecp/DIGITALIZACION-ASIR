@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valorar FP</title>
+    <style>
+        *{
+            font-family: Arial;
+        }
+        label{
+            color: blue;
+        }
+        input{
+            border: black solid 2px;
+        }
+        .modulo{
+            color: yellow;
+        }
+        .modulo select{
+            color: red;
+        }
+        submit{
+            color: green;
+           text-decoration: white;
+        }
+    </style>
+
+</head>
+<body>
+    <form action="respuesta.php" method="get">
+        <h1>Formulario de contacto</h1>
+        <label for="nombre">Nombre</label> <input type="text" id="nombre" name="nombre"><br>
+        <p class="modulo">Curso:</p>
+        <INPUT type="radio" id="ASIR" name="FP" value="ASIR"><label for="ASIR">ASIR</label>
+        <INPUT type="radio" id="DAW" name="FP" value="DAW"><label for="DAW">DAW</label>
+        <INPUT type="radio" id="DAM" name="FP" value="DAM"><label for="DAM">DAM</label>
+        <HR>
+        <select class="modulo" id="modulofav" name="modulofav">
+            <option value=" " selected>Seleccione uno</option>
+            <option value="lenguajes">Lenguajes de Marcas</option>
+            <option value="bases">Bases de Datos</option>
+            <option value="programacion">Programación</option>
+        </select> <br>
+        <P class="modulo">Comentarios:</P>
+        <textarea name="comentarios" id="comentarios" ROWS="10" COLS="50"></textarea><BR>
+        <input type="submit" name="enviar" value="Enviar">
+</form>
+</body>
+</html>

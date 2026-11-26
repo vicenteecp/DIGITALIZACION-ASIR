@@ -65,9 +65,6 @@ p {
     margin-bottom: 20px;
 }
 
-/* ========== TRAYECTORIA ========== */
-
-/* Cada etapa es una caja con una barra de color a la izquierda */
 .etapa {
     background-color: #f4f8fa;
     border-left: 5px solid #1f5f7a;
